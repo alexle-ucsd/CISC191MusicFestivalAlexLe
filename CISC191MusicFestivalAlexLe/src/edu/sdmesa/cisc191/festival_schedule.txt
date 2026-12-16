@@ -1,0 +1,447 @@
+# Electronic Music Festival schedule
+# Day	Stage	Artist or event	Start minute	End minute
+# Minutes are measured from midnight of the selected festival day.
+# Values >= 1440 indicate times after midnight (e.g., 1547 = 1:47 AM).
+Friday	House Pineapple	Laidback Luke B2B Chuckie	1140	1200
+Friday	House Pineapple	Korolova	1200	1260
+Friday	House Pineapple	Argy	1260	1320
+Friday	House Pineapple	OPENING CEREMONY: KINETIC LAUNCH	1320	1327
+Friday	House Pineapple	Chris Lorenzo	1327	1395
+Friday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1395	1399
+Friday	House Pineapple	Sofi Tukker	1399	1468
+Friday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1468	1472
+Friday	House Pineapple	The Chainsmokers	1472	1540
+Friday	House Pineapple	MAIN FIREWORKS	1540	1547
+Friday	House Pineapple	FISHER	1547	1617
+Friday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1617	1621
+Friday	House Pineapple	Porter Robinson (DJ Set)	1621	1690
+Friday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1690	1694
+Friday	House Pineapple	Charlotte de Witte	1694	1768
+Friday	House Pineapple	CLOSING CEREMONY: ASCENT	1768	1770
+Friday	Techno Vault	Max Dean B2B Luke Dean	1020	1135
+Friday	Techno Vault	Jackie Hollander	1140	1195
+Friday	Techno Vault	Roddy Lima	1195	1255
+Friday	Techno Vault	Westend	1255	1315
+Friday	Techno Vault	Walker & Royce B2B VNSSA	1315	1375
+Friday	Techno Vault	Underworld	1390	1450
+Friday	Techno Vault	MEDUZA	1465	1540
+Friday	Techno Vault	NOTION	1547	1607
+Friday	Techno Vault	MPH	1607	1682
+Friday	Techno Vault	San Pacho	1682	1770
+Friday	Remote Box	1991	1140	1200
+Friday	Remote Box	Bou	1200	1260
+Friday	Remote Box	Nico Moreno	1260	1320
+Friday	Remote Box	I Hate Models	1320	1395
+Friday	Remote Box	Levity	1395	1465
+Friday	Remote Box	Wooli	1465	1535
+Friday	Remote Box	The Outlaw	1535	1595
+Friday	Remote Box	Holy Priest	1595	1650
+Friday	Remote Box	Ray Volpe	1650	1710
+Friday	Remote Box	Level Up	1710	1770
+Friday	Bass Reactor	Anastazja	1140	1230
+Friday	Bass Reactor	Mëstiza	1230	1320
+Friday	Bass Reactor	DJ Tennis B2B Chloé Caillet	1320	1410
+Friday	Bass Reactor	Peggy Gou	1410	1500
+Friday	Bass Reactor	Adriatique	1500	1590
+Friday	Bass Reactor	Joseph Capriati	1590	1680
+Friday	Bass Reactor	Eli Brown	1680	1770
+Friday	Trance Horizon	RIOT	1140	1190
+Friday	Trance Horizon	The Masquerade	1190	1240
+Friday	Trance Horizon	HEYZ	1240	1290
+Friday	Trance Horizon	MUZZ	1290	1350
+Friday	Trance Horizon	GorillaT	1350	1410
+Friday	Trance Horizon	GHENGAR	1410	1470
+Friday	Trance Horizon	ATLiens	1470	1530
+Friday	Trance Horizon	Kai Wachi	1530	1590
+Friday	Trance Horizon	Adventure Club (Throwback Set)	1590	1650
+Friday	Trance Horizon	Culture Shock	1650	1710
+Friday	Trance Horizon	Cyclops	1710	1770
+Friday	Afterdark Arena	DØMINA	1140	1230
+Friday	Afterdark Arena	Serafina	1230	1290
+Friday	Afterdark Arena	Johannes Schuster	1290	1350
+Friday	Afterdark Arena	Adrian Mills	1350	1410
+Friday	Afterdark Arena	Cloudy	1410	1470
+Friday	Afterdark Arena	KUKO	1470	1530
+Friday	Afterdark Arena	GRAVEDGR	1530	1590
+Friday	Afterdark Arena	Rebekah	1590	1650
+Friday	Afterdark Arena	Dyen	1650	1710
+Friday	Afterdark Arena	Stan Christ	1710	1770
+Friday	Electric Paradise	Sarah de Warren	1140	1200
+Friday	Electric Paradise	Matty Ralph	1200	1260
+Friday	Electric Paradise	Cold Blue	1260	1320
+Friday	Electric Paradise	Pegassi	1320	1380
+Friday	Electric Paradise	Darude	1380	1440
+Friday	Electric Paradise	Cosmic Gate	1440	1500
+Friday	Electric Paradise	Gareth Emery	1500	1560
+Friday	Electric Paradise	Ilan Bluestone	1560	1620
+Friday	Electric Paradise	Paul van Dyk	1620	1680
+Friday	Electric Paradise	Darren Porter	1680	1770
+Friday	Cyber Galaxy	Abana B2B Juliet Mendoza	1140	1200
+Friday	Cyber Galaxy	SLAMM	1200	1260
+Friday	Cyber Galaxy	Luuk van Dijk	1260	1335
+Friday	Cyber Galaxy	Omar+	1335	1410
+Friday	Cyber Galaxy	Luke Dean	1410	1485
+Friday	Cyber Galaxy	Josh Baker	1485	1560
+Friday	Cyber Galaxy	Max Dean	1560	1635
+Friday	Cyber Galaxy	Obskür	1635	1710
+Friday	Cyber Galaxy	Toman	1710	1770
+Friday	Rhythm Factory	Heidi Lawden B2B Masha Mar	1020	1140
+Friday	Rhythm Factory	Stacy Christine	1140	1200
+Friday	Rhythm Factory	The Carry Nation	1200	1290
+Friday	Rhythm Factory	Massimiliano Pagliara	1290	1380
+Friday	Rhythm Factory	PARAMIDA	1380	1470
+Friday	Rhythm Factory	salute B2B Chloé Caillet	1470	1590
+Friday	Rhythm Factory	Robert Hood	1590	1680
+Friday	Rhythm Factory	Avalon Emerson	1680	1770
+Friday	Solar Frequency	Trouble	1140	1230
+Friday	Solar Frequency	Dip B2B Vertigo	1230	1320
+Friday	Solar Frequency	Machete	1320	1410
+Friday	Solar Frequency	Danny The Wildchild	1410	1500
+Friday	Solar Frequency	Mr Deeds	1500	1590
+Friday	Solar Frequency	R.A.W.	1590	1680
+Friday	Solar Frequency	Skanka	1680	1770
+Friday	Digital Dreams	Jruiz	1140	1200
+Friday	Digital Dreams	Cardo	1200	1260
+Friday	Digital Dreams	J.Patron	1260	1320
+Friday	Digital Dreams	CC Love	1320	1410
+Friday	Digital Dreams	Jfuse	1410	1500
+Friday	Digital Dreams	Dramos	1500	1590
+Friday	Digital Dreams	Guari	1590	1680
+Friday	Digital Dreams	DJ Exile	1680	1770
+Friday	Underground Empire	The Kandyman	1140	1230
+Friday	Underground Empire	Demigod	1230	1305
+Friday	Underground Empire	DJ Louis Love	1305	1380
+Friday	Underground Empire	R.A.W.	1380	1455
+Friday	Underground Empire	Ron D Core	1455	1530
+Friday	Underground Empire	Moonpup	1530	1605
+Friday	Underground Empire	Steve Leclair	1605	1680
+Friday	Underground Empire	Jason Splat	1680	1770
+Friday	Skyline Beats	Big Daddy Kess	1140	1200
+Friday	Skyline Beats	Sussy	1200	1260
+Friday	Skyline Beats	Dono	1260	1320
+Friday	Skyline Beats	Max Low	1320	1380
+Friday	Skyline Beats	Joey G	1380	1440
+Friday	Skyline Beats	Taylor Kade	1440	1500
+Friday	Skyline Beats	Castor & Pollux	1500	1560
+Friday	Skyline Beats	Zaanee	1560	1620
+Friday	Skyline Beats	Topcat	1620	1680
+Friday	Skyline Beats	PLS&TY	1680	1770
+Friday	Infinity Sound	GL00M13	1140	1215
+Friday	Infinity Sound	Punky Brewstar	1215	1290
+Friday	Infinity Sound	Inspektor Gadjet	1290	1365
+Friday	Infinity Sound	SkibKid	1365	1440
+Friday	Infinity Sound	99Jakes	1440	1530
+Friday	Infinity Sound	Hixxy	1530	1620
+Friday	Infinity Sound	Kygore	1620	1695
+Friday	Infinity Sound	Hartshorn	1695	1770
+Friday	Midnight Odyssey	Söso Drü	1140	1200
+Friday	Midnight Odyssey	Sami G	1245	1305
+Friday	Midnight Odyssey	Dirty Audio	1335	1395
+Friday	Midnight Odyssey	Grant Fisher	1440	1500
+Friday	Midnight Odyssey	Roadhouse	1530	1590
+Friday	Midnight Odyssey	DJ Lucky Lou	1640	1700
+Friday	Neon Universe	Not Not	1140	1215
+Friday	Neon Universe	Mer Bear	1215	1290
+Friday	Neon Universe	Lady Sinclair	1290	1365
+Friday	Neon Universe	Tsu Nami presents Club Tsu	1365	1440
+Friday	Neon Universe	ARMNHMR presents PASSPORT	1440	1530
+Friday	Neon Universe	ero808	1530	1620
+Friday	Neon Universe	Kelland	1620	1695
+Friday	Neon Universe	Tavatli	1695	1770
+Friday	Eagle Fly	Jem.G	1140	1230
+Friday	Eagle Fly	Kelland	1320	1410
+Friday	Eagle Fly	Juliet Mendoza	1410	1500
+Friday	Eagle Fly	Gold Lemonade	1500	1590
+Friday	Eagle Fly	NXSTY	1590	1680
+Saturday	House Pineapple	AR/CO	1140	1200
+Saturday	House Pineapple	HAYLA	1200	1260
+Saturday	House Pineapple	Sub Focus	1260	1320
+Saturday	House Pineapple	OPENING CEREMONY: KINETIC LAUNCH	1320	1327
+Saturday	House Pineapple	Steve Aoki	1327	1395
+Saturday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1395	1399
+Saturday	House Pineapple	Hardwell	1399	1468
+Saturday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1468	1472
+Saturday	House Pineapple	John Summit	1472	1540
+Saturday	House Pineapple	MAIN FIREWORKS	1540	1547
+Saturday	House Pineapple	Subtronics	1547	1617
+Saturday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1617	1621
+Saturday	House Pineapple	Kaskade	1621	1690
+Saturday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1690	1694
+Saturday	House Pineapple	Above & Beyond (Sunrise Set)	1694	1768
+Saturday	House Pineapple	CLOSING CEREMONY: SKYBOUND	1768	1770
+Saturday	Techno Vault	Frost Children	1140	1215
+Saturday	Techno Vault	Hannah Laing	1215	1285
+Saturday	Techno Vault	Snow Strippers	1285	1335
+Saturday	Techno Vault	VTSS (In The Round)	1335	1410
+Saturday	Techno Vault	The Prodigy	1415	1475
+Saturday	Techno Vault	BUNT. (In The Round)	1480	1570
+Saturday	Techno Vault	Interplanetary Criminal	1570	1650
+Saturday	Techno Vault	MALUGI	1650	1710
+Saturday	Techno Vault	DJ Gigola B2B MCR-T	1710	1770
+Saturday	Remote Box	DJ Mandy	1140	1200
+Saturday	Remote Box	Röz	1200	1275
+Saturday	Remote Box	KETTAMA	1275	1365
+Saturday	Remote Box	Sammy Virji	1365	1455
+Saturday	Remote Box	Tiësto	1455	1545
+Saturday	Remote Box	Peggy Gou B2B KI/KI	1545	1635
+Saturday	Remote Box	Boys Noize	1635	1710
+Saturday	Remote Box	Lilly Palmer	1710	1770
+Saturday	Bass Reactor	mink	1140	1230
+Saturday	Bass Reactor	Silvie Loto	1230	1320
+Saturday	Bass Reactor	Ahmed Spins	1320	1410
+Saturday	Bass Reactor	Luciano	1410	1530
+Saturday	Bass Reactor	Prospa	1530	1650
+Saturday	Bass Reactor	Josh Baker B3B KETTAMA B3B Prospa	1650	1770
+Saturday	Trance Horizon	Fallen w/ MC Dino	1140	1190
+Saturday	Trance Horizon	Avello B2B Dennett	1190	1240
+Saturday	Trance Horizon	Viperactive	1240	1290
+Saturday	Trance Horizon	Hybrid Minds	1290	1350
+Saturday	Trance Horizon	YDG	1350	1410
+Saturday	Trance Horizon	Delta Heavy	1410	1470
+Saturday	Trance Horizon	Getter	1470	1530
+Saturday	Trance Horizon	Eptic B2B SPACE LACES	1530	1590
+Saturday	Trance Horizon	Doctor P B3B Flux Pavilion B3B FUNTCASE	1590	1650
+Saturday	Trance Horizon	HOL!	1650	1710
+Saturday	Trance Horizon	Mary Droppinz	1710	1770
+Saturday	Afterdark Arena	CUTDWN	1140	1230
+Saturday	Afterdark Arena	Dead X	1230	1290
+Saturday	Afterdark Arena	The Saints	1290	1350
+Saturday	Afterdark Arena	Rob Gee B2B Lenny Dee	1350	1410
+Saturday	Afterdark Arena	Lady Faith B2B LNY TNZ	1410	1470
+Saturday	Afterdark Arena	Audiofreq B3B Code Black B3B Toneshifterz	1470	1530
+Saturday	Afterdark Arena	Da Tweekaz	1530	1590
+Saturday	Afterdark Arena	Lil Texas	1590	1650
+Saturday	Afterdark Arena	Mish	1650	1710
+Saturday	Afterdark Arena	Alyssa Jolee	1710	1770
+Saturday	Electric Paradise	Chris Metcalfe	1140	1230
+Saturday	Electric Paradise	SUPERSTRINGS	1230	1290
+Saturday	Electric Paradise	Billy Gillies	1290	1350
+Saturday	Electric Paradise	Paul Oakenfold	1350	1410
+Saturday	Electric Paradise	Andrew Rayel	1410	1470
+Saturday	Electric Paradise	Maddix	1470	1530
+Saturday	Electric Paradise	Mathame	1530	1590
+Saturday	Electric Paradise	Astrix	1590	1650
+Saturday	Electric Paradise	T78	1650	1710
+Saturday	Electric Paradise	Thomas Schumacher	1710	1770
+Saturday	Cyber Galaxy	Slugg	1140	1200
+Saturday	Cyber Galaxy	DREYA V	1200	1260
+Saturday	Cyber Galaxy	Discip	1260	1320
+Saturday	Cyber Galaxy	OMNOM	1320	1395
+Saturday	Cyber Galaxy	Noizu	1395	1470
+Saturday	Cyber Galaxy	Wax Motif	1470	1545
+Saturday	Cyber Galaxy	CID	1545	1620
+Saturday	Cyber Galaxy	HNTR	1620	1695
+Saturday	Cyber Galaxy	Bolo the DJ (Sunrise Set)	1695	1770
+Saturday	Rhythm Factory	Player Dave	1140	1200
+Saturday	Rhythm Factory	Spray	1200	1260
+Saturday	Rhythm Factory	BASHKKA B2B Sedef Adasi	1260	1350
+Saturday	Rhythm Factory	HAAi B2B Luke Alessi	1350	1440
+Saturday	Rhythm Factory	MCR-T	1440	1515
+Saturday	Rhythm Factory	Bad Boombox B2B Ollie Lishman	1515	1590
+Saturday	Rhythm Factory	Benwal	1590	1650
+Saturday	Rhythm Factory	BAUGRUPPE90	1650	1710
+Saturday	Rhythm Factory	Club Angel	1710	1770
+Saturday	Solar Frequency	PHNX	1140	1230
+Saturday	Solar Frequency	DJ Nightstalker	1230	1320
+Saturday	Solar Frequency	CRS?	1320	1410
+Saturday	Solar Frequency	Fury	1410	1500
+Saturday	Solar Frequency	Airglo	1500	1590
+Saturday	Solar Frequency	Koji Aiken	1590	1680
+Saturday	Solar Frequency	FALKO	1680	1770
+Saturday	Digital Dreams	DJ Lucky Lou	1140	1230
+Saturday	Digital Dreams	Luke Alexander	1230	1320
+Saturday	Digital Dreams	Alves	1320	1410
+Saturday	Digital Dreams	DREYA V	1410	1500
+Saturday	Digital Dreams	Trace	1500	1590
+Saturday	Digital Dreams	Eli Fola	1590	1680
+Saturday	Digital Dreams	Skilah	1680	1770
+Saturday	Underground Empire	DJ Flite	1140	1230
+Saturday	Underground Empire	Tony Gamboa	1230	1305
+Saturday	Underground Empire	Reid Speed	1305	1380
+Saturday	Underground Empire	Fester B3B Oscure B3B Thee-O	1380	1530
+Saturday	Underground Empire	Mellinfunk	1530	1605
+Saturday	Underground Empire	Jon Bishop	1605	1680
+Saturday	Underground Empire	Eric Davenport	1680	1770
+Saturday	Skyline Beats	AJ Ball	1140	1185
+Saturday	Skyline Beats	Linney	1185	1245
+Saturday	Skyline Beats	Justus	1245	1305
+Saturday	Skyline Beats	Matt Faulk	1365	1440
+Saturday	Skyline Beats	Polar Bears	1440	1500
+Saturday	Skyline Beats	GRAVAGERZ	1500	1560
+Saturday	Skyline Beats	Odd Language	1560	1620
+Saturday	Skyline Beats	Damon Sharpe	1620	1680
+Saturday	Skyline Beats	Micah Martin	1680	1770
+Saturday	Infinity Sound	n0where g1rl	1140	1215
+Saturday	Infinity Sound	ANDROCIDED	1215	1290
+Saturday	Infinity Sound	love2hate	1290	1365
+Saturday	Infinity Sound	fluttershy	1365	1440
+Saturday	Infinity Sound	DJ Flapjack	1440	1530
+Saturday	Infinity Sound	Jimni Cricket	1530	1620
+Saturday	Infinity Sound	Vulkauf	1620	1695
+Saturday	Infinity Sound	Puking Spice Latte	1695	1770
+Saturday	Midnight Odyssey	Carneyval	1140	1200
+Saturday	Midnight Odyssey	Roxy Ferrari	1245	1305
+Saturday	Midnight Odyssey	Dazy Duke	1335	1395
+Saturday	Midnight Odyssey	MADDS	1440	1500
+Saturday	Midnight Odyssey	Slim McGraw	1530	1590
+Saturday	Midnight Odyssey	Taylor Kade	1640	1700
+Saturday	Neon Universe	Gusta	1140	1215
+Saturday	Neon Universe	Raje	1215	1290
+Saturday	Neon Universe	Benni Ola	1290	1365
+Saturday	Neon Universe	Player Dave	1365	1440
+Saturday	Neon Universe	CANARY YELLOW	1440	1530
+Saturday	Neon Universe	Samson	1530	1620
+Saturday	Neon Universe	Mattilo	1620	1695
+Saturday	Neon Universe	Valentina Soto	1695	1770
+Saturday	Eagle Fly	Espii	1140	1230
+Saturday	Eagle Fly	Mateezy	1230	1320
+Saturday	Eagle Fly	Eve Lauren	1320	1410
+Saturday	Eagle Fly	Off in LALA	1410	1500
+Saturday	Eagle Fly	Abana	1500	1590
+Sunday	House Pineapple	Trace	1140	1200
+Sunday	House Pineapple	Ship Wrek	1200	1260
+Sunday	House Pineapple	Layton Giordani	1260	1320
+Sunday	House Pineapple	OPENING CEREMONY: KINETIC LAUNCH	1320	1327
+Sunday	House Pineapple	Funk Tribu	1327	1395
+Sunday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1395	1399
+Sunday	House Pineapple	GRiZ B2B Wooli	1399	1468
+Sunday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1468	1472
+Sunday	House Pineapple	Zedd	1472	1540
+Sunday	House Pineapple	MAIN FIREWORKS	1540	1547
+Sunday	House Pineapple	Martin Garrix	1547	1617
+Sunday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1617	1621
+Sunday	House Pineapple	Cloonee	1621	1690
+Sunday	House Pineapple	INTERMEZZO: KINETIC JOURNEY	1690	1694
+Sunday	House Pineapple	Armin van Buuren (Sunrise Set)	1694	1768
+Sunday	House Pineapple	CLOSING CEREMONY: CELEBRATION	1768	1770
+Sunday	Techno Vault	GRAVAGERZ	1140	1200
+Sunday	Techno Vault	Nostalgix	1200	1260
+Sunday	Techno Vault	William Black	1260	1320
+Sunday	Techno Vault	San Holo (Wholesome Riddim Set)	1320	1380
+Sunday	Techno Vault	Dabin	1380	1445
+Sunday	Techno Vault	Alison Wonderland	1445	1505
+Sunday	Techno Vault	Seven Lions	1505	1580
+Sunday	Techno Vault	Restricted	1580	1640
+Sunday	Techno Vault	Black Tiger Sex Machine	1640	1710
+Sunday	Techno Vault	Nico Moreno B2B Holy Priest	1710	1770
+Sunday	Remote Box	Linska	1140	1230
+Sunday	Remote Box	ANNA	1230	1320
+Sunday	Remote Box	Beltran	1320	1410
+Sunday	Remote Box	Chris Stussy	1410	1500
+Sunday	Remote Box	Solomun	1500	1590
+Sunday	Remote Box	Vintage Culture	1590	1680
+Sunday	Remote Box	Kevin de Vries	1680	1770
+Sunday	Bass Reactor	Bad Beat	1140	1215
+Sunday	Bass Reactor	Frankie Bones	1215	1290
+Sunday	Bass Reactor	Adiel	1290	1370
+Sunday	Bass Reactor	DJ Gigola	1370	1450
+Sunday	Bass Reactor	999999999	1450	1530
+Sunday	Bass Reactor	Indira Paganotto	1530	1610
+Sunday	Bass Reactor	KI/KI	1610	1690
+Sunday	Bass Reactor	Klangkuenstler	1690	1770
+Sunday	Trance Horizon	DJ Nightstalker w/ MC Dino	1140	1190
+Sunday	Trance Horizon	Sippy	1190	1240
+Sunday	Trance Horizon	EAZYBAKED	1240	1290
+Sunday	Trance Horizon	INFEKT B2B SampliFire	1290	1350
+Sunday	Trance Horizon	A.M.C w/ Phantom	1350	1410
+Sunday	Trance Horizon	Virtual Riot	1410	1470
+Sunday	Trance Horizon	PEEKABOO	1470	1530
+Sunday	Trance Horizon	Ahee B2B Liquid Stranger	1530	1590
+Sunday	Trance Horizon	Whethan	1590	1650
+Sunday	Trance Horizon	Boogie T B2B DISTINCT MOTIVE	1650	1710
+Sunday	Trance Horizon	ÆON:MODE (Sunrise Set)	1710	1770
+Sunday	Afterdark Arena	Sihk	1140	1230
+Sunday	Afterdark Arena	CLAWZ	1230	1290
+Sunday	Afterdark Arena	The Purge	1290	1350
+Sunday	Afterdark Arena	Yosuf	1350	1410
+Sunday	Afterdark Arena	DJ Isaac	1410	1470
+Sunday	Afterdark Arena	Vieze Asbak	1470	1530
+Sunday	Afterdark Arena	Sub Zero Project	1530	1590
+Sunday	Afterdark Arena	Rooler	1590	1650
+Sunday	Afterdark Arena	Warface	1650	1710
+Sunday	Afterdark Arena	MADGRRL B2B VESSEL	1710	1770
+Sunday	Electric Paradise	Warung	1140	1200
+Sunday	Electric Paradise	Shingo Nakamura	1200	1260
+Sunday	Electric Paradise	Rebūke	1260	1320
+Sunday	Electric Paradise	Cristoph	1320	1380
+Sunday	Electric Paradise	Eli & Fur	1380	1440
+Sunday	Electric Paradise	Tinlicker (DJ Set)	1440	1500
+Sunday	Electric Paradise	Cassian	1500	1575
+Sunday	Electric Paradise	Massano	1575	1650
+Sunday	Electric Paradise	Innellea	1650	1710
+Sunday	Electric Paradise	KREAM	1710	1770
+Sunday	Cyber Galaxy	Klo	1140	1200
+Sunday	Cyber Galaxy	Murphy's Law	1200	1275
+Sunday	Cyber Galaxy	Sidney Charles B2B Bushbaby	1275	1350
+Sunday	Cyber Galaxy	Skream	1350	1425
+Sunday	Cyber Galaxy	Hamdi	1425	1500
+Sunday	Cyber Galaxy	Chris Lorenzo B2B bullet tooth	1500	1575
+Sunday	Cyber Galaxy	Silva Bumpa	1575	1650
+Sunday	Cyber Galaxy	Morgan Seatree	1650	1710
+Sunday	Cyber Galaxy	Lu.Re	1710	1770
+Sunday	Rhythm Factory	Alves	1140	1230
+Sunday	Rhythm Factory	Isabella	1230	1350
+Sunday	Rhythm Factory	KinAhau	1350	1440
+Sunday	Rhythm Factory	Tiga	1440	1530
+Sunday	Rhythm Factory	DJ Tennis B2B Red Axes	1530	1650
+Sunday	Rhythm Factory	Beltran B2B Simas	1650	1770
+Sunday	Solar Frequency	Connor Q	1140	1230
+Sunday	Solar Frequency	Fallen	1230	1320
+Sunday	Solar Frequency	Rohaan (DnB Set)	1320	1410
+Sunday	Solar Frequency	Justin Hawkes	1410	1500
+Sunday	Solar Frequency	AK1200	1500	1590
+Sunday	Solar Frequency	APX1	1590	1680
+Sunday	Solar Frequency	Scooba	1680	1770
+Sunday	Digital Dreams	Espii	1140	1200
+Sunday	Digital Dreams	Soraya	1200	1260
+Sunday	Digital Dreams	Doozie	1260	1320
+Sunday	Digital Dreams	BROSA	1320	1395
+Sunday	Digital Dreams	Juos	1395	1530
+Sunday	Digital Dreams	Rommii	1530	1605
+Sunday	Digital Dreams	Close Friends Only	1605	1680
+Sunday	Underground Empire	Kendo	1140	1230
+Sunday	Underground Empire	Mars	1230	1305
+Sunday	Underground Empire	Mark Lewis	1305	1380
+Sunday	Underground Empire	Steve Loria	1380	1455
+Sunday	Underground Empire	Frankie Bones	1455	1530
+Sunday	Underground Empire	Donald Glaude	1530	1605
+Sunday	Underground Empire	Charles Feelgood	1605	1680
+Sunday	Underground Empire	Mark E Quark	1680	1770
+Sunday	Skyline Beats	Assembly	1140	1200
+Sunday	Skyline Beats	Ward Andrews	1200	1260
+Sunday	Skyline Beats	Neon Deluz	1260	1320
+Sunday	Skyline Beats	Tensteps	1320	1380
+Sunday	Skyline Beats	just.shaun	1380	1440
+Sunday	Skyline Beats	Goshfather	1440	1500
+Sunday	Skyline Beats	Silver Panda	1500	1560
+Sunday	Skyline Beats	Nekter	1560	1620
+Sunday	Skyline Beats	Tim Clark	1620	1680
+Sunday	Skyline Beats	Synnhaven	1680	1770
+Sunday	Infinity Sound	Nerz	1140	1215
+Sunday	Infinity Sound	Kimmycat	1215	1290
+Sunday	Infinity Sound	Lexxy Jax	1290	1365
+Sunday	Infinity Sound	Simon Apex (Lost Boy Tribute Set)	1365	1440
+Sunday	Infinity Sound	Kuta	1440	1530
+Sunday	Infinity Sound	Lucky Rabbit	1530	1620
+Sunday	Infinity Sound	Muñequita	1620	1695
+Sunday	Infinity Sound	2B Happy	1695	1770
+Sunday	Midnight Odyssey	John Price	1140	1200
+Sunday	Midnight Odyssey	Bad Ash	1245	1305
+Sunday	Midnight Odyssey	Sommer Ray	1335	1395
+Sunday	Midnight Odyssey	Disko Cowboy	1440	1500
+Sunday	Midnight Odyssey	Ashley Walls	1530	1590
+Sunday	Midnight Odyssey	Willie Pake	1640	1700
+Sunday	Neon Universe	Chassi	1140	1215
+Sunday	Neon Universe	Odd Language	1215	1290
+Sunday	Neon Universe	Wolfie	1290	1365
+Sunday	Neon Universe	CHIBS	1365	1440
+Sunday	Neon Universe	2dy4	1440	1530
+Sunday	Neon Universe	SQISHI	1530	1620
+Sunday	Neon Universe	SISTO	1620	1695
+Sunday	Neon Universe	Vicious	1695	1770
+Sunday	Eagle Fly	Marc V	1140	1230
+Sunday	Eagle Fly	Raje	1230	1320
+Sunday	Eagle Fly	Dena	1320	1410
+Sunday	Eagle Fly	Eric Dlux	1410	1500
+Sunday	Eagle Fly	Valentina Soto	1500	1590
+Sunday	Eagle Fly	MTK	1590	1680

@@ -1,21 +1,50 @@
 package edu.sdmesa.cisc191;
 
-import javax.swing.*;
-import java.awt.*;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
-import java.util.Random;
-import java.time.LocalTime;
-import java.time.format.DateTimeFormatter;
-
+import java.awt.BasicStroke;
+import java.awt.BorderLayout;
+import java.awt.Color;
+import java.awt.Component;
+import java.awt.Cursor;
+import java.awt.Dimension;
+import java.awt.FlowLayout;
+import java.awt.Font;
+import java.awt.Graphics;
+import java.awt.Graphics2D;
+import java.awt.RenderingHints;
 import java.io.File;
 import java.io.FileWriter;
-import java.io.PrintWriter;
 import java.io.IOException;
+import java.io.InputStream;
+import java.io.PrintWriter;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Scanner;
 
+import javax.swing.AbstractAction;
+import javax.swing.BorderFactory;
+import javax.swing.Box;
+import javax.swing.BoxLayout;
+import javax.swing.Icon;
+import javax.swing.JButton;
+import javax.swing.JDialog;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import javax.swing.JList;
+import javax.swing.JPanel;
+import javax.swing.JPopupMenu;
+import javax.swing.JScrollPane;
+import javax.swing.JSeparator;
+import javax.swing.JTextArea;
+import javax.swing.JTextField;
+import javax.swing.KeyStroke;
+import javax.swing.ListSelectionModel;
+import javax.swing.SwingConstants;
+import javax.swing.SwingUtilities;
+
 public class FestivalGUI extends JFrame {
+
+	private static final long serialVersionUID = 1L;
 
 	private List<Attendee> attendees = new ArrayList<>();
 
@@ -687,455 +716,80 @@ public class FestivalGUI extends JFrame {
 		}
 	}
 
+	/**
+	 * Loads the festival schedule from a text file. LO8: Text File I/O.
+	 */
 	private void generateFestivalSchedule() {
-		schedule.clear();
-		// EDC Las Vegas 2026 published set times, May 15-17.
-		// Stage names are custom; gaps between performances are intentional.
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "Laidback Luke B2B Chuckie", 1140, 1200));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "Korolova", 1200, 1260));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "Argy", 1260, 1320));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "OPENING CEREMONY: KINETIC LAUNCH", 1320, 1327));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "Chris Lorenzo", 1327, 1395));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1395, 1399));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "Sofi Tukker", 1399, 1468));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1468, 1472));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "The Chainsmokers", 1472, 1540));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "MAIN FIREWORKS", 1540, 1547));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "FISHER", 1547, 1617));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1617, 1621));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "Porter Robinson (DJ Set)", 1621, 1690));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1690, 1694));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "Charlotte de Witte", 1694, 1768));
-		schedule.add(new ScheduleEntry("Friday", stageNames[0], "CLOSING CEREMONY: ASCENT", 1768, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "Max Dean B2B Luke Dean", 1020, 1135));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "Jackie Hollander", 1140, 1195));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "Roddy Lima", 1195, 1255));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "Westend", 1255, 1315));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "Walker & Royce B2B VNSSA", 1315, 1375));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "Underworld", 1390, 1450));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "MEDUZA", 1465, 1540));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "NOTION", 1547, 1607));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "MPH", 1607, 1682));
-		schedule.add(new ScheduleEntry("Friday", stageNames[1], "San Pacho", 1682, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "1991", 1140, 1200));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "Bou", 1200, 1260));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "Nico Moreno", 1260, 1320));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "I Hate Models", 1320, 1395));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "Levity", 1395, 1465));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "Wooli", 1465, 1535));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "The Outlaw", 1535, 1595));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "Holy Priest", 1595, 1650));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "Ray Volpe", 1650, 1710));
-		schedule.add(new ScheduleEntry("Friday", stageNames[2], "Level Up", 1710, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[3], "Anastazja", 1140, 1230));
-		schedule.add(new ScheduleEntry("Friday", stageNames[3], "Mëstiza", 1230, 1320));
-		schedule.add(new ScheduleEntry("Friday", stageNames[3], "DJ Tennis B2B Chloé Caillet", 1320, 1410));
-		schedule.add(new ScheduleEntry("Friday", stageNames[3], "Peggy Gou", 1410, 1500));
-		schedule.add(new ScheduleEntry("Friday", stageNames[3], "Adriatique", 1500, 1590));
-		schedule.add(new ScheduleEntry("Friday", stageNames[3], "Joseph Capriati", 1590, 1680));
-		schedule.add(new ScheduleEntry("Friday", stageNames[3], "Eli Brown", 1680, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "RIOT", 1140, 1190));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "The Masquerade", 1190, 1240));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "HEYZ", 1240, 1290));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "MUZZ", 1290, 1350));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "GorillaT", 1350, 1410));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "GHENGAR", 1410, 1470));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "ATLiens", 1470, 1530));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "Kai Wachi", 1530, 1590));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "Adventure Club (Throwback Set)", 1590, 1650));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "Culture Shock", 1650, 1710));
-		schedule.add(new ScheduleEntry("Friday", stageNames[4], "Cyclops", 1710, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "DØMINA", 1140, 1230));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "Serafina", 1230, 1290));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "Johannes Schuster", 1290, 1350));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "Adrian Mills", 1350, 1410));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "Cloudy", 1410, 1470));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "KUKO", 1470, 1530));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "GRAVEDGR", 1530, 1590));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "Rebekah", 1590, 1650));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "Dyen", 1650, 1710));
-		schedule.add(new ScheduleEntry("Friday", stageNames[5], "Stan Christ", 1710, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Sarah de Warren", 1140, 1200));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Matty Ralph", 1200, 1260));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Cold Blue", 1260, 1320));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Pegassi", 1320, 1380));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Darude", 1380, 1440));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Cosmic Gate", 1440, 1500));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Gareth Emery", 1500, 1560));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Ilan Bluestone", 1560, 1620));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Paul van Dyk", 1620, 1680));
-		schedule.add(new ScheduleEntry("Friday", stageNames[6], "Darren Porter", 1680, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[7], "Abana B2B Juliet Mendoza", 1140, 1200));
-		schedule.add(new ScheduleEntry("Friday", stageNames[7], "SLAMM", 1200, 1260));
-		schedule.add(new ScheduleEntry("Friday", stageNames[7], "Luuk van Dijk", 1260, 1335));
-		schedule.add(new ScheduleEntry("Friday", stageNames[7], "Omar+", 1335, 1410));
-		schedule.add(new ScheduleEntry("Friday", stageNames[7], "Luke Dean", 1410, 1485));
-		schedule.add(new ScheduleEntry("Friday", stageNames[7], "Josh Baker", 1485, 1560));
-		schedule.add(new ScheduleEntry("Friday", stageNames[7], "Max Dean", 1560, 1635));
-		schedule.add(new ScheduleEntry("Friday", stageNames[7], "Obskür", 1635, 1710));
-		schedule.add(new ScheduleEntry("Friday", stageNames[7], "Toman", 1710, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[8], "Heidi Lawden B2B Masha Mar", 1020, 1140));
-		schedule.add(new ScheduleEntry("Friday", stageNames[8], "Stacy Christine", 1140, 1200));
-		schedule.add(new ScheduleEntry("Friday", stageNames[8], "The Carry Nation", 1200, 1290));
-		schedule.add(new ScheduleEntry("Friday", stageNames[8], "Massimiliano Pagliara", 1290, 1380));
-		schedule.add(new ScheduleEntry("Friday", stageNames[8], "PARAMIDA", 1380, 1470));
-		schedule.add(new ScheduleEntry("Friday", stageNames[8], "salute B2B Chloé Caillet", 1470, 1590));
-		schedule.add(new ScheduleEntry("Friday", stageNames[8], "Robert Hood", 1590, 1680));
-		schedule.add(new ScheduleEntry("Friday", stageNames[8], "Avalon Emerson", 1680, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[9], "Trouble", 1140, 1230));
-		schedule.add(new ScheduleEntry("Friday", stageNames[9], "Dip B2B Vertigo", 1230, 1320));
-		schedule.add(new ScheduleEntry("Friday", stageNames[9], "Machete", 1320, 1410));
-		schedule.add(new ScheduleEntry("Friday", stageNames[9], "Danny The Wildchild", 1410, 1500));
-		schedule.add(new ScheduleEntry("Friday", stageNames[9], "Mr Deeds", 1500, 1590));
-		schedule.add(new ScheduleEntry("Friday", stageNames[9], "R.A.W.", 1590, 1680));
-		schedule.add(new ScheduleEntry("Friday", stageNames[9], "Skanka", 1680, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[10], "Jruiz", 1140, 1200));
-		schedule.add(new ScheduleEntry("Friday", stageNames[10], "Cardo", 1200, 1260));
-		schedule.add(new ScheduleEntry("Friday", stageNames[10], "J.Patron", 1260, 1320));
-		schedule.add(new ScheduleEntry("Friday", stageNames[10], "CC Love", 1320, 1410));
-		schedule.add(new ScheduleEntry("Friday", stageNames[10], "Jfuse", 1410, 1500));
-		schedule.add(new ScheduleEntry("Friday", stageNames[10], "Dramos", 1500, 1590));
-		schedule.add(new ScheduleEntry("Friday", stageNames[10], "Guari", 1590, 1680));
-		schedule.add(new ScheduleEntry("Friday", stageNames[10], "DJ Exile", 1680, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[11], "The Kandyman", 1140, 1230));
-		schedule.add(new ScheduleEntry("Friday", stageNames[11], "Demigod", 1230, 1305));
-		schedule.add(new ScheduleEntry("Friday", stageNames[11], "DJ Louis Love", 1305, 1380));
-		schedule.add(new ScheduleEntry("Friday", stageNames[11], "R.A.W.", 1380, 1455));
-		schedule.add(new ScheduleEntry("Friday", stageNames[11], "Ron D Core", 1455, 1530));
-		schedule.add(new ScheduleEntry("Friday", stageNames[11], "Moonpup", 1530, 1605));
-		schedule.add(new ScheduleEntry("Friday", stageNames[11], "Steve Leclair", 1605, 1680));
-		schedule.add(new ScheduleEntry("Friday", stageNames[11], "Jason Splat", 1680, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "Big Daddy Kess", 1140, 1200));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "Sussy", 1200, 1260));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "Dono", 1260, 1320));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "Max Low", 1320, 1380));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "Joey G", 1380, 1440));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "Taylor Kade", 1440, 1500));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "Castor & Pollux", 1500, 1560));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "Zaanee", 1560, 1620));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "Topcat", 1620, 1680));
-		schedule.add(new ScheduleEntry("Friday", stageNames[12], "PLS&TY", 1680, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[13], "GL00M13", 1140, 1215));
-		schedule.add(new ScheduleEntry("Friday", stageNames[13], "Punky Brewstar", 1215, 1290));
-		schedule.add(new ScheduleEntry("Friday", stageNames[13], "Inspektor Gadjet", 1290, 1365));
-		schedule.add(new ScheduleEntry("Friday", stageNames[13], "SkibKid", 1365, 1440));
-		schedule.add(new ScheduleEntry("Friday", stageNames[13], "99Jakes", 1440, 1530));
-		schedule.add(new ScheduleEntry("Friday", stageNames[13], "Hixxy", 1530, 1620));
-		schedule.add(new ScheduleEntry("Friday", stageNames[13], "Kygore", 1620, 1695));
-		schedule.add(new ScheduleEntry("Friday", stageNames[13], "Hartshorn", 1695, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[14], "Söso Drü", 1140, 1200));
-		schedule.add(new ScheduleEntry("Friday", stageNames[14], "Sami G", 1245, 1305));
-		schedule.add(new ScheduleEntry("Friday", stageNames[14], "Dirty Audio", 1335, 1395));
-		schedule.add(new ScheduleEntry("Friday", stageNames[14], "Grant Fisher", 1440, 1500));
-		schedule.add(new ScheduleEntry("Friday", stageNames[14], "Roadhouse", 1530, 1590));
-		schedule.add(new ScheduleEntry("Friday", stageNames[14], "DJ Lucky Lou", 1640, 1700));
-		schedule.add(new ScheduleEntry("Friday", stageNames[15], "Not Not", 1140, 1215));
-		schedule.add(new ScheduleEntry("Friday", stageNames[15], "Mer Bear", 1215, 1290));
-		schedule.add(new ScheduleEntry("Friday", stageNames[15], "Lady Sinclair", 1290, 1365));
-		schedule.add(new ScheduleEntry("Friday", stageNames[15], "Tsu Nami presents Club Tsu", 1365, 1440));
-		schedule.add(new ScheduleEntry("Friday", stageNames[15], "ARMNHMR presents PASSPORT", 1440, 1530));
-		schedule.add(new ScheduleEntry("Friday", stageNames[15], "ero808", 1530, 1620));
-		schedule.add(new ScheduleEntry("Friday", stageNames[15], "Kelland", 1620, 1695));
-		schedule.add(new ScheduleEntry("Friday", stageNames[15], "Tavatli", 1695, 1770));
-		schedule.add(new ScheduleEntry("Friday", stageNames[16], "Jem.G", 1140, 1230));
-		schedule.add(new ScheduleEntry("Friday", stageNames[16], "Kelland", 1320, 1410));
-		schedule.add(new ScheduleEntry("Friday", stageNames[16], "Juliet Mendoza", 1410, 1500));
-		schedule.add(new ScheduleEntry("Friday", stageNames[16], "Gold Lemonade", 1500, 1590));
-		schedule.add(new ScheduleEntry("Friday", stageNames[16], "NXSTY", 1590, 1680));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "AR/CO", 1140, 1200));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "HAYLA", 1200, 1260));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "Sub Focus", 1260, 1320));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "OPENING CEREMONY: KINETIC LAUNCH", 1320, 1327));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "Steve Aoki", 1327, 1395));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1395, 1399));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "Hardwell", 1399, 1468));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1468, 1472));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "John Summit", 1472, 1540));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "MAIN FIREWORKS", 1540, 1547));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "Subtronics", 1547, 1617));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1617, 1621));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "Kaskade", 1621, 1690));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1690, 1694));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "Above & Beyond (Sunrise Set)", 1694, 1768));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[0], "CLOSING CEREMONY: SKYBOUND", 1768, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[1], "Frost Children", 1140, 1215));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[1], "Hannah Laing", 1215, 1285));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[1], "Snow Strippers", 1285, 1335));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[1], "VTSS (In The Round)", 1335, 1410));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[1], "The Prodigy", 1415, 1475));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[1], "BUNT. (In The Round)", 1480, 1570));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[1], "Interplanetary Criminal", 1570, 1650));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[1], "MALUGI", 1650, 1710));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[1], "DJ Gigola B2B MCR-T", 1710, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[2], "DJ Mandy", 1140, 1200));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[2], "Röz", 1200, 1275));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[2], "KETTAMA", 1275, 1365));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[2], "Sammy Virji", 1365, 1455));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[2], "Tiësto", 1455, 1545));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[2], "Peggy Gou B2B KI/KI", 1545, 1635));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[2], "Boys Noize", 1635, 1710));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[2], "Lilly Palmer", 1710, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[3], "mink", 1140, 1230));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[3], "Silvie Loto", 1230, 1320));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[3], "Ahmed Spins", 1320, 1410));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[3], "Luciano", 1410, 1530));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[3], "Prospa", 1530, 1650));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[3], "Josh Baker B3B KETTAMA B3B Prospa", 1650, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "Fallen w/ MC Dino", 1140, 1190));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "Avello B2B Dennett", 1190, 1240));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "Viperactive", 1240, 1290));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "Hybrid Minds", 1290, 1350));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "YDG", 1350, 1410));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "Delta Heavy", 1410, 1470));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "Getter", 1470, 1530));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "Eptic B2B SPACE LACES", 1530, 1590));
-		schedule.add(
-				new ScheduleEntry("Saturday", stageNames[4], "Doctor P B3B Flux Pavilion B3B FUNTCASE", 1590, 1650));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "HOL!", 1650, 1710));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[4], "Mary Droppinz", 1710, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[5], "CUTDWN", 1140, 1230));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[5], "Dead X", 1230, 1290));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[5], "The Saints", 1290, 1350));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[5], "Rob Gee B2B Lenny Dee", 1350, 1410));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[5], "Lady Faith B2B LNY TNZ", 1410, 1470));
-		schedule.add(
-				new ScheduleEntry("Saturday", stageNames[5], "Audiofreq B3B Code Black B3B Toneshifterz", 1470, 1530));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[5], "Da Tweekaz", 1530, 1590));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[5], "Lil Texas", 1590, 1650));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[5], "Mish", 1650, 1710));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[5], "Alyssa Jolee", 1710, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "Chris Metcalfe", 1140, 1230));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "SUPERSTRINGS", 1230, 1290));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "Billy Gillies", 1290, 1350));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "Paul Oakenfold", 1350, 1410));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "Andrew Rayel", 1410, 1470));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "Maddix", 1470, 1530));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "Mathame", 1530, 1590));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "Astrix", 1590, 1650));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "T78", 1650, 1710));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[6], "Thomas Schumacher", 1710, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[7], "Slugg", 1140, 1200));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[7], "DREYA V", 1200, 1260));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[7], "Discip", 1260, 1320));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[7], "OMNOM", 1320, 1395));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[7], "Noizu", 1395, 1470));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[7], "Wax Motif", 1470, 1545));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[7], "CID", 1545, 1620));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[7], "HNTR", 1620, 1695));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[7], "Bolo the DJ (Sunrise Set)", 1695, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[8], "Player Dave", 1140, 1200));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[8], "Spray", 1200, 1260));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[8], "BASHKKA B2B Sedef Adasi", 1260, 1350));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[8], "HAAi B2B Luke Alessi", 1350, 1440));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[8], "MCR-T", 1440, 1515));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[8], "Bad Boombox B2B Ollie Lishman", 1515, 1590));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[8], "Benwal", 1590, 1650));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[8], "BAUGRUPPE90", 1650, 1710));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[8], "Club Angel", 1710, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[9], "PHNX", 1140, 1230));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[9], "DJ Nightstalker", 1230, 1320));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[9], "CRS?", 1320, 1410));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[9], "Fury", 1410, 1500));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[9], "Airglo", 1500, 1590));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[9], "Koji Aiken", 1590, 1680));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[9], "FALKO", 1680, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[10], "DJ Lucky Lou", 1140, 1230));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[10], "Luke Alexander", 1230, 1320));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[10], "Alves", 1320, 1410));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[10], "DREYA V", 1410, 1500));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[10], "Trace", 1500, 1590));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[10], "Eli Fola", 1590, 1680));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[10], "Skilah", 1680, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[11], "DJ Flite", 1140, 1230));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[11], "Tony Gamboa", 1230, 1305));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[11], "Reid Speed", 1305, 1380));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[11], "Fester B3B Oscure B3B Thee-O", 1380, 1530));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[11], "Mellinfunk", 1530, 1605));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[11], "Jon Bishop", 1605, 1680));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[11], "Eric Davenport", 1680, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[12], "AJ Ball", 1140, 1185));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[12], "Linney", 1185, 1245));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[12], "Justus", 1245, 1305));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[12], "Matt Faulk", 1365, 1440));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[12], "Polar Bears", 1440, 1500));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[12], "GRAVAGERZ", 1500, 1560));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[12], "Odd Language", 1560, 1620));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[12], "Damon Sharpe", 1620, 1680));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[12], "Micah Martin", 1680, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[13], "n0where g1rl", 1140, 1215));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[13], "ANDROCIDED", 1215, 1290));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[13], "love2hate", 1290, 1365));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[13], "fluttershy", 1365, 1440));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[13], "DJ Flapjack", 1440, 1530));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[13], "Jimni Cricket", 1530, 1620));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[13], "Vulkauf", 1620, 1695));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[13], "Puking Spice Latte", 1695, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[14], "Carneyval", 1140, 1200));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[14], "Roxy Ferrari", 1245, 1305));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[14], "Dazy Duke", 1335, 1395));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[14], "MADDS", 1440, 1500));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[14], "Slim McGraw", 1530, 1590));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[14], "Taylor Kade", 1640, 1700));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[15], "Gusta", 1140, 1215));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[15], "Raje", 1215, 1290));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[15], "Benni Ola", 1290, 1365));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[15], "Player Dave", 1365, 1440));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[15], "CANARY YELLOW", 1440, 1530));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[15], "Samson", 1530, 1620));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[15], "Mattilo", 1620, 1695));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[15], "Valentina Soto", 1695, 1770));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[16], "Espii", 1140, 1230));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[16], "Mateezy", 1230, 1320));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[16], "Eve Lauren", 1320, 1410));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[16], "Off in LALA", 1410, 1500));
-		schedule.add(new ScheduleEntry("Saturday", stageNames[16], "Abana", 1500, 1590));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "Trace", 1140, 1200));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "Ship Wrek", 1200, 1260));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "Layton Giordani", 1260, 1320));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "OPENING CEREMONY: KINETIC LAUNCH", 1320, 1327));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "Funk Tribu", 1327, 1395));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1395, 1399));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "GRiZ B2B Wooli", 1399, 1468));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1468, 1472));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "Zedd", 1472, 1540));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "MAIN FIREWORKS", 1540, 1547));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "Martin Garrix", 1547, 1617));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1617, 1621));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "Cloonee", 1621, 1690));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "INTERMEZZO: KINETIC JOURNEY", 1690, 1694));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "Armin van Buuren (Sunrise Set)", 1694, 1768));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[0], "CLOSING CEREMONY: CELEBRATION", 1768, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "GRAVAGERZ", 1140, 1200));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "Nostalgix", 1200, 1260));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "William Black", 1260, 1320));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "San Holo (Wholesome Riddim Set)", 1320, 1380));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "Dabin", 1380, 1445));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "Alison Wonderland", 1445, 1505));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "Seven Lions", 1505, 1580));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "Restricted", 1580, 1640));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "Black Tiger Sex Machine", 1640, 1710));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[1], "Nico Moreno B2B Holy Priest", 1710, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[2], "Linska", 1140, 1230));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[2], "ANNA", 1230, 1320));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[2], "Beltran", 1320, 1410));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[2], "Chris Stussy", 1410, 1500));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[2], "Solomun", 1500, 1590));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[2], "Vintage Culture", 1590, 1680));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[2], "Kevin de Vries", 1680, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[3], "Bad Beat", 1140, 1215));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[3], "Frankie Bones", 1215, 1290));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[3], "Adiel", 1290, 1370));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[3], "DJ Gigola", 1370, 1450));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[3], "999999999", 1450, 1530));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[3], "Indira Paganotto", 1530, 1610));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[3], "KI/KI", 1610, 1690));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[3], "Klangkuenstler", 1690, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "DJ Nightstalker w/ MC Dino", 1140, 1190));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "Sippy", 1190, 1240));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "EAZYBAKED", 1240, 1290));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "INFEKT B2B SampliFire", 1290, 1350));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "A.M.C w/ Phantom", 1350, 1410));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "Virtual Riot", 1410, 1470));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "PEEKABOO", 1470, 1530));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "Ahee B2B Liquid Stranger", 1530, 1590));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "Whethan", 1590, 1650));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "Boogie T B2B DISTINCT MOTIVE", 1650, 1710));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[4], "ÆON:MODE (Sunrise Set)", 1710, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "Sihk", 1140, 1230));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "CLAWZ", 1230, 1290));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "The Purge", 1290, 1350));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "Yosuf", 1350, 1410));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "DJ Isaac", 1410, 1470));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "Vieze Asbak", 1470, 1530));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "Sub Zero Project", 1530, 1590));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "Rooler", 1590, 1650));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "Warface", 1650, 1710));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[5], "MADGRRL B2B VESSEL", 1710, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "Warung", 1140, 1200));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "Shingo Nakamura", 1200, 1260));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "Rebūke", 1260, 1320));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "Cristoph", 1320, 1380));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "Eli & Fur", 1380, 1440));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "Tinlicker (DJ Set)", 1440, 1500));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "Cassian", 1500, 1575));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "Massano", 1575, 1650));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "Innellea", 1650, 1710));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[6], "KREAM", 1710, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[7], "Klo", 1140, 1200));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[7], "Murphy's Law", 1200, 1275));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[7], "Sidney Charles B2B Bushbaby", 1275, 1350));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[7], "Skream", 1350, 1425));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[7], "Hamdi", 1425, 1500));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[7], "Chris Lorenzo B2B bullet tooth", 1500, 1575));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[7], "Silva Bumpa", 1575, 1650));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[7], "Morgan Seatree", 1650, 1710));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[7], "Lu.Re", 1710, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[8], "Alves", 1140, 1230));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[8], "Isabella", 1230, 1350));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[8], "KinAhau", 1350, 1440));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[8], "Tiga", 1440, 1530));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[8], "DJ Tennis B2B Red Axes", 1530, 1650));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[8], "Beltran B2B Simas", 1650, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[9], "Connor Q", 1140, 1230));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[9], "Fallen", 1230, 1320));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[9], "Rohaan (DnB Set)", 1320, 1410));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[9], "Justin Hawkes", 1410, 1500));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[9], "AK1200", 1500, 1590));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[9], "APX1", 1590, 1680));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[9], "Scooba", 1680, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[10], "Espii", 1140, 1200));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[10], "Soraya", 1200, 1260));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[10], "Doozie", 1260, 1320));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[10], "BROSA", 1320, 1395));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[10], "Juos", 1395, 1530));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[10], "Rommii", 1530, 1605));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[10], "Close Friends Only", 1605, 1680));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[11], "Kendo", 1140, 1230));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[11], "Mars", 1230, 1305));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[11], "Mark Lewis", 1305, 1380));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[11], "Steve Loria", 1380, 1455));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[11], "Frankie Bones", 1455, 1530));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[11], "Donald Glaude", 1530, 1605));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[11], "Charles Feelgood", 1605, 1680));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[11], "Mark E Quark", 1680, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "Assembly", 1140, 1200));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "Ward Andrews", 1200, 1260));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "Neon Deluz", 1260, 1320));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "Tensteps", 1320, 1380));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "just.shaun", 1380, 1440));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "Goshfather", 1440, 1500));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "Silver Panda", 1500, 1560));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "Nekter", 1560, 1620));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "Tim Clark", 1620, 1680));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[12], "Synnhaven", 1680, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[13], "Nerz", 1140, 1215));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[13], "Kimmycat", 1215, 1290));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[13], "Lexxy Jax", 1290, 1365));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[13], "Simon Apex (Lost Boy Tribute Set)", 1365, 1440));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[13], "Kuta", 1440, 1530));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[13], "Lucky Rabbit", 1530, 1620));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[13], "Muñequita", 1620, 1695));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[13], "2B Happy", 1695, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[14], "John Price", 1140, 1200));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[14], "Bad Ash", 1245, 1305));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[14], "Sommer Ray", 1335, 1395));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[14], "Disko Cowboy", 1440, 1500));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[14], "Ashley Walls", 1530, 1590));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[14], "Willie Pake", 1640, 1700));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[15], "Chassi", 1140, 1215));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[15], "Odd Language", 1215, 1290));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[15], "Wolfie", 1290, 1365));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[15], "CHIBS", 1365, 1440));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[15], "2dy4", 1440, 1530));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[15], "SQISHI", 1530, 1620));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[15], "SISTO", 1620, 1695));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[15], "Vicious", 1695, 1770));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[16], "Marc V", 1140, 1230));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[16], "Raje", 1230, 1320));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[16], "Dena", 1320, 1410));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[16], "Eric Dlux", 1410, 1500));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[16], "Valentina Soto", 1500, 1590));
-		schedule.add(new ScheduleEntry("Sunday", stageNames[16], "MTK", 1590, 1680));
+		InputStream input = FestivalGUI.class.getResourceAsStream("festival_schedule.txt");
+
+		if (input == null) {
+			throw new IllegalStateException("Schedule file not found.");
+		}
+
+		try {
+			List<ScheduleEntry> loadedSchedule = readFestivalSchedule(input, festivalDays, stageNames);
+
+			schedule.clear();
+			schedule.addAll(loadedSchedule);
+
+		} catch (IOException e) {
+			throw new IllegalStateException("Unable to load festival schedule: " + e.getMessage(), e);
+		}
+	}
+
+	/**
+	 * Reads and validates festival schedule entries.
+	 */
+	private static List<ScheduleEntry> readFestivalSchedule(InputStream input, String[] days, String[] stages)
+			throws IOException {
+
+		List<ScheduleEntry> entries = new ArrayList<>();
+
+		try (Scanner scanner = new Scanner(input, StandardCharsets.UTF_8)) {
+
+			int lineNumber = 0;
+
+			while (scanner.hasNextLine()) {
+				String line = scanner.nextLine();
+				lineNumber++;
+
+				if (line.isBlank() || line.startsWith("#")) {
+					continue;
+				}
+
+				String[] data = line.split("\\t", -1);
+
+				if (data.length != 5 || !List.of(days).contains(data[0]) || !List.of(stages).contains(data[1])
+						|| data[2].isBlank()) {
+					throw new IOException("Invalid schedule data on line " + lineNumber);
+				}
+
+				try {
+					int start = Integer.parseInt(data[3]);
+					int end = Integer.parseInt(data[4]);
+
+					if (start < 0 || end <= start || end > 2880) {
+						throw new IOException("Invalid set time on line " + lineNumber);
+					}
+
+					entries.add(new ScheduleEntry(data[0], data[1], data[2], start, end));
+
+				} catch (NumberFormatException e) {
+					throw new IOException("Invalid time on line " + lineNumber, e);
+				}
+			}
+
+			if (scanner.ioException() != null) {
+				throw scanner.ioException();
+			}
+		}
+
+		if (entries.isEmpty()) {
+			throw new IOException("The schedule file is empty.");
+		}
+
+		return entries;
+
 	}
 
 	private String formatTime(int totalMinutes) {
